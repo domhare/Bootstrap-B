@@ -18,7 +18,7 @@ Transparent PNG, 406 × 516 px. Replace the file to change it.
 ## Trusted section (`images/faq.png`)
 
 The phone next to "Trusted by the people around the world".
-Transparent PNG, 400 × 535 px. Replace the file to change it.
+Transparent PNG, 460 × 535 px. Replace the file to change it.
 
 ## Partner logos (`images/partners/`)
 

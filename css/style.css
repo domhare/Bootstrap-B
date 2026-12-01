@@ -105,7 +105,7 @@ body { font-family: var(--bs-body-font-family); background: #fff; }
 @media (min-width: 992px) { .benefit-visual { width: min(406px, 36vw); } }
 
 /* Trusted: images/faq.png */
-.trusted-visual { width: 100%; max-width: 400px; }
+.trusted-visual { width: 100%; max-width: 460px; }
 .trusted-img { display: block; width: 100%; height: auto; }
 .collected-card { left: 150px; top: 40px; display: flex; align-items: center; gap: 10px; padding: 10px 14px; }
 .ring { width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; font-size: .65rem; font-weight: 600;

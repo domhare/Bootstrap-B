@@ -151,3 +151,10 @@ body { font-family: var(--bs-body-font-family); background: #fff; }
   .benefit-visual { width: 260px; }
   .green-circle { width: 260px; height: 260px; }
 }
+
+/* Real images (see js/images.js and images/README.md) */
+.avatar.has-img { background-size: cover; background-position: center; color: transparent; }
+.partner-logo { max-height: 40px; max-width: 80%; object-fit: contain; }
+.has-photo > :not(.phone-photo):not(.float-card):not(.play-btn) { display: none; }
+.phone-photo { position: relative; z-index: 1; display: block; max-width: 100%; max-height: 100%; margin: 0 auto; object-fit: contain; }
+.hero-visual.has-photo, .trusted-visual.has-photo, .benefit-visual.has-photo { display: grid; place-items: center; }

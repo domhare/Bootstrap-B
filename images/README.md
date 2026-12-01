@@ -4,14 +4,6 @@ Drop your pictures into this folder using the exact file names below, then push.
 The page picks them up by itself. Until a file is added, the page keeps its
 built-in drawn version, so nothing ever shows as a broken image.
 
-## Avatars (`images/avatars/`)
-
-Square photos, at least 200 × 200 px, `.jpg`.
-
-| File | Where it shows |
-|---|---|
-| `michel.jpg` | Michel Jackson on the "Trusted" phone |
-
 ## Top banner (`images/hero.png`)
 
 The whole picture on the right of "Join the best Cryptocurrency Exchange":
@@ -23,15 +15,10 @@ To change it, replace the file with one of the same size and layout.
 The phone on the green circle in "Benefit and regulated exchange".
 Transparent PNG, 406 × 516 px. Replace the file to change it.
 
-## Phone in the Trusted section (`images/`)
+## Trusted section (`images/faq.png`)
 
-Transparent `.png` works best (e.g. a hand holding a phone, or a phone mockup).
-When one is added it replaces the drawn phone in that section; the floating
-cards around it stay.
-
-| File | Section | Suggested size |
-|---|---|---|
-| `trusted-phone.png` | "Trusted by the people around the world" | 340 × 440 px |
+The phone next to "Trusted by the people around the world".
+Transparent PNG, 400 × 535 px. Replace the file to change it.
 
 ## Partner logos (`images/partners/`)
 

@@ -104,12 +104,9 @@ body { font-family: var(--bs-body-font-family); background: #fff; }
 .benefit-img { display: block; width: 100%; height: auto; }
 @media (min-width: 992px) { .benefit-visual { width: min(406px, 36vw); } }
 
-/* Trusted */
-.trusted-visual { position: relative; width: 340px; max-width: 100%; height: 440px; }
-.trusted-visual .phone { position: absolute; left: 20px; top: 20px; z-index: 1; }
-.trusted-circle { position: absolute; border-radius: 50%; }
-.trusted-circle.navy { width: 230px; height: 230px; background: #4b4f8a; left: 110px; top: 90px; }
-.trusted-circle.green { width: 200px; height: 200px; background: var(--brand); left: 90px; top: 150px; }
+/* Trusted: images/faq.png */
+.trusted-visual { width: 100%; max-width: 400px; }
+.trusted-img { display: block; width: 100%; height: auto; }
 .collected-card { left: 150px; top: 40px; display: flex; align-items: center; gap: 10px; padding: 10px 14px; }
 .ring { width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; font-size: .65rem; font-weight: 600;
   background: radial-gradient(#fff 58%, transparent 60%), conic-gradient(#3aa0ff 0 70%, #e6eef6 70% 100%); }
@@ -155,17 +152,8 @@ body { font-family: var(--bs-body-font-family); background: #fff; }
 @media (max-width: 359.98px) { .hero-visual { zoom: .5; } }
 @media (max-width: 991.98px) { .min-vh-hero { min-height: 0; } }
 
-@media (max-width: 420px) {
-  .trusted-visual { width: 260px; height: 440px; }
-  .trusted-visual .phone { left: 0; }
-  .trusted-circle.navy { width: 190px; height: 190px; left: 70px; }
-  .trusted-circle.green { width: 170px; height: 170px; left: 50px; }
-  .collected-card { left: 90px; top: 30px; }
-}
-
 /* Real images (see js/images.js and images/README.md) */
 .avatar.has-img { background-size: cover; background-position: center; color: transparent; }
 .partner-logo { max-height: 40px; max-width: 80%; object-fit: contain; }
 .has-photo > :not(.phone-photo):not(.float-card):not(.play-btn) { display: none; }
 .phone-photo { position: relative; z-index: 1; display: block; max-width: 100%; max-height: 100%; margin: 0 auto; object-fit: contain; }
-.trusted-visual.has-photo { display: grid; place-items: center; }

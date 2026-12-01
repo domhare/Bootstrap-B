@@ -10,12 +10,15 @@ Square photos, at least 200 × 200 px, `.jpg`.
 
 | File | Where it shows |
 |---|---|
-| `michel.jpg` | Michel Jackson on all three phones |
-| `bid-1.jpg` | Top Bids, 1st row (The First 5,000 Days) |
-| `bid-2.jpg` | Top Bids, 2nd row (CryptoPunks) |
-| `bid-3.jpg` | Top Bids, 3rd row (First Tweet of Ceo) |
+| `michel.jpg` | Michel Jackson on the two lower phones |
 
-## Phones (`images/`)
+## Top banner (`images/hero.png`)
+
+The whole picture on the right of "Join the best Cryptocurrency Exchange":
+phone, Top Bids, GPU mining and rates cards. Transparent PNG, 638 × 615 px.
+To change it, replace the file with one of the same size and layout.
+
+## Phones in lower sections (`images/`)
 
 Transparent `.png` works best (e.g. a hand holding a phone, or a phone mockup).
 When one is added it replaces the drawn phone in that section; the floating
@@ -23,7 +26,6 @@ cards around it stay.
 
 | File | Section | Suggested size |
 |---|---|---|
-| `hero-phone.png` | Top banner, "Join the best Cryptocurrency Exchange" | 460 × 480 px |
 | `benefit-phone.png` | "Benefit and regulated exchange" (centre) | 300 × 420 px |
 | `trusted-phone.png` | "Trusted by the people around the world" | 340 × 440 px |
 

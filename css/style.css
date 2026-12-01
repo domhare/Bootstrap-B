@@ -44,7 +44,7 @@ body { font-family: var(--bs-body-font-family); background: #fff; }
 .hero-kicker span::after { content: ""; position: absolute; right: -16px; top: 50%; transform: translateY(-50%);
   width: 28px; height: 28px; border-radius: 50%; background: var(--brand-soft); z-index: -1; }
 .hero-title { font-size: clamp(2.4rem, 4.6vw, 3.3rem); font-weight: 600; line-height: 1.35; }
-.hero-text { font-size: 1rem; line-height: 1.85; max-width: 430px; }
+.hero-text { font-size: 1rem; font-weight: 500; line-height: 1.85; max-width: 430px; }
 .hero-btn { min-width: 175px; padding: 1rem 1.5rem; font-size: 1rem; border-radius: 6px; }
 .highlight { position: relative; z-index: 0; }
 .highlight::after { content: ""; position: absolute; right: -.5em; top: 50%; transform: translateY(-50%);

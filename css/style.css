@@ -1,5 +1,5 @@
 :root {
-  --brand: #26a046;
+  --brand: #319745;
   --brand-dark: #1e8a3b;
   --brand-soft: #e3f4e7;
   --navy: #14164f;
@@ -121,7 +121,7 @@ body { font-family: var(--bs-body-font-family); background: #fff; }
 /* Trial */
 .trial { background: var(--brand-soft); }
 .trial-input { border: 0; font-size: .9rem; }
-.trial-input:focus { box-shadow: 0 0 0 .2rem rgba(38,160,70,.25); }
+.trial-input:focus { box-shadow: 0 0 0 .2rem rgba(49,151,69,.25); }
 
 /* Footer */
 .footer-links li { font-size: .82rem; color: var(--bs-secondary-color); margin-bottom: .6rem; }

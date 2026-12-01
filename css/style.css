@@ -34,7 +34,7 @@ body { font-family: var(--bs-body-font-family); background: #fff; }
 .min-vh-hero { min-height: 560px; }
 .hero-panel { position: absolute; top: 0; bottom: 0; left: 60%; width: 30%; background: var(--brand-soft); }
 .hero-kicker { position: relative; }
-.hero-title { font-size: clamp(2.2rem, 4.5vw, 3.4rem); font-weight: 500; line-height: 1.25; }
+.hero-title { font-size: clamp(2.2rem, 4.5vw, 3.4rem); font-weight: 600; line-height: 1.25; }
 .highlight { position: relative; z-index: 0; }
 .highlight::after { content: ""; position: absolute; right: -.5em; top: 50%; transform: translateY(-50%);
   width: 1.5em; height: 1.5em; border-radius: 50%; background: var(--brand); opacity: .9; z-index: -1; }
@@ -82,7 +82,7 @@ body { font-family: var(--bs-body-font-family); background: #fff; }
 .rates-card { right: -20px; top: 375px; width: 240px; }
 
 /* Benefits */
-.section-title { font-size: clamp(1.6rem, 3vw, 2.1rem); font-weight: 500; }
+.section-title { font-size: clamp(1.6rem, 3vw, 2.1rem); font-weight: 600; }
 .corner-blob { position: absolute; left: -30px; top: 20px; width: 60px; height: 60px; border-radius: 50%; background: var(--brand-soft); }
 .feature-icon { width: 46px; height: 46px; border-radius: 8px; background: var(--brand-soft); color: var(--brand);
   display: grid; place-items: center; font-size: 1.3rem; margin-bottom: 1.5rem; }

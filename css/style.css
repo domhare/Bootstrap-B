@@ -100,6 +100,37 @@ body { font-family: var(--bs-body-font-family); background: #fff; }
   border-radius: 6px; margin-bottom: 4px; }
 .coin-row.active { background: var(--brand); color: #fff; }
 
+/* Trusted */
+.trusted-visual { position: relative; width: 340px; max-width: 100%; height: 440px; }
+.trusted-visual .phone { position: absolute; left: 20px; top: 20px; z-index: 1; }
+.trusted-circle { position: absolute; border-radius: 50%; }
+.trusted-circle.navy { width: 230px; height: 230px; background: #4b4f8a; left: 110px; top: 90px; }
+.trusted-circle.green { width: 200px; height: 200px; background: var(--brand); left: 90px; top: 150px; }
+.collected-card { left: 150px; top: 40px; display: flex; align-items: center; gap: 10px; padding: 10px 14px; }
+.ring { width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; font-size: .65rem; font-weight: 600;
+  background: radial-gradient(#fff 58%, transparent 60%), conic-gradient(#3aa0ff 0 70%, #e6eef6 70% 100%); }
+.trust-item { display: flex; gap: 16px; align-items: flex-start; margin-bottom: 1.5rem; }
+.trust-icon { width: 48px; height: 48px; flex-shrink: 0; border-radius: 8px; display: grid; place-items: center;
+  font-size: 1.25rem; color: var(--navy); background: #fff; box-shadow: 0 8px 22px rgba(20,22,79,.10); }
+.trust-icon.active { background: var(--brand); color: #fff; }
+
+/* Partners */
+.partner { height: 72px; border-radius: 8px; background: #fff; box-shadow: 0 8px 24px rgba(20,22,79,.07);
+  display: flex; align-items: center; justify-content: center; gap: 8px; font-weight: 600; font-size: 1.1rem; color: #333; }
+
+/* Trial */
+.trial { background: var(--brand-soft); }
+.trial-input { border: 0; font-size: .9rem; }
+.trial-input:focus { box-shadow: 0 0 0 .2rem rgba(38,160,70,.25); }
+
+/* Footer */
+.footer-links li { font-size: .82rem; color: var(--bs-secondary-color); margin-bottom: .6rem; }
+.footer-links a { color: var(--bs-secondary-color); text-decoration: none; }
+.footer-links a:hover { color: var(--brand); }
+.social { width: 30px; height: 30px; border-radius: 6px; display: grid; place-items: center; background: #111; color: #fff;
+  text-decoration: none; font-size: .8rem; }
+.social.active, .social:hover { background: var(--brand); color: #fff; }
+
 /* Responsive */
 @media (max-width: 991.98px) {
   .hero-visual { max-width: 400px; }
@@ -112,6 +143,11 @@ body { font-family: var(--bs-body-font-family); background: #fff; }
   .hero-visual { height: 520px; }
   .bids-card { top: 180px; }
   .rates-card { top: 430px; }
+  .trusted-visual { width: 260px; height: 440px; }
+  .trusted-visual .phone { left: 0; }
+  .trusted-circle.navy { width: 190px; height: 190px; left: 70px; }
+  .trusted-circle.green { width: 170px; height: 170px; left: 50px; }
+  .collected-card { left: 90px; top: 30px; }
   .benefit-visual { width: 260px; }
   .green-circle { width: 260px; height: 260px; }
 }

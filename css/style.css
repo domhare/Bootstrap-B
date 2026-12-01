@@ -3,7 +3,8 @@
   --brand-dark: #1e8a3b;
   --brand-soft: #e3f4e7;
   --navy: #14164f;
-  --hero-bg: #f4f8f6;
+  --hero-bg: #f7fcfa;
+  --hero-strip: #c4e3ce;
   --bs-body-font-family: "Poppins", system-ui, sans-serif;
   --bs-body-color: #111;
 }
@@ -37,8 +38,6 @@ body { font-family: var(--bs-body-font-family); background: #fff; }
 
 .hero { background: var(--hero-bg); padding-top: 90px; }
 .min-vh-hero { min-height: 678px; }
-/* Stops part-way down, so its bottom edge is hidden behind the phone */
-.hero-panel { position: absolute; top: 0; height: 62%; left: 57.4%; width: 33.3%; background: var(--brand-soft); }
 .hero-kicker { font-size: .8rem; }
 .hero-kicker span { position: relative; z-index: 0; }
 .hero-kicker span::after { content: ""; position: absolute; right: -16px; top: 50%; transform: translateY(-50%);
@@ -63,6 +62,11 @@ body { font-family: var(--bs-body-font-family); background: #fff; }
    images/hero.png (638 x 615) has ~30px of transparent margin, so it is
    offset to line its content up with the stage. */
 .hero-visual { position: relative; width: 580px; height: 525px; zoom: 1; }
+/* Green strip, measured from the reference: 380px wide, starting 61px left of
+   the phone, running up to the top of the hero (clipped there) and ending
+   behind the Top Bids card. Lives in the stage so it scales and moves with
+   the picture at every screen width. */
+.hero-strip { position: absolute; left: 111px; width: 380px; top: -2000px; bottom: 165px; background: var(--hero-strip); }
 .hero-img { position: absolute; left: -28px; top: -31px; width: 638px; height: 615px; max-width: none; }
 
 /* Phone mockup */
